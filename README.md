@@ -48,7 +48,7 @@ brew tap alvaroofernaandez/tap
 brew install --cask aval
 ```
 
-Casks are a macOS feature of Homebrew. Whether `brew install --cask` works on Linux is unverified here; use the install options in the [aval README](https://github.com/alvaroofernaandez/aval#install) there.
+Casks are a macOS feature of Homebrew. Whether `brew install --cask` works on Linux is unverified here; see the install options in the [aval README](https://github.com/alvaroofernaandez/aval#install).
 
 <br/>
 
